@@ -54,7 +54,7 @@ export default function MyMoves() {
       
       <div className="flex-1 overflow-y-auto pb-4">
         {/* Upcoming Move Header */}
-        <div className="bg-primary text-primary-foreground p-6 pt-8 pb-10 shadow-md">
+        <div className="bg-brand-gradient text-white p-6 pt-8 pb-10 shadow-md">
           <div className="flex justify-between items-start mb-6">
             <div>
               <p className="text-primary-foreground/80 text-xs font-semibold tracking-wider uppercase mb-1">Upcoming Move</p>

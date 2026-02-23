@@ -31,8 +31,9 @@
 }
 
 :root {
-  /* Roadway Moving Brand Colors: Red, Black, White */
-  --brand-red: 351 83% 49%; /* #E31837 */
+  /* Roadway Moving Brand Colors */
+  --brand-blue: 236 70% 39%; /* #1E22AA */
+  --brand-pink: 327 100% 49%; /* #FA008A */
   --brand-black: 0 0% 0%; /* #000000 */
   --brand-white: 0 0% 100%; /* #FFFFFF */
   
@@ -45,7 +46,7 @@
   --popover: 0 0% 100%;
   --popover-foreground: 0 0% 9%;
   
-  --primary: var(--brand-red);
+  --primary: var(--brand-blue);
   --primary-foreground: 0 0% 100%;
   
   --secondary: 0 0% 96%;
@@ -62,9 +63,19 @@
 
   --border: 0 0% 90%;
   --input: 0 0% 90%;
-  --ring: var(--brand-red);
+  --ring: var(--brand-blue);
 
   --radius: 0.75rem;
+}
+
+.bg-brand-gradient {
+  background: linear-gradient(90deg, #FA008A 0%, #1E22AA 100%);
+}
+.text-brand-gradient {
+  background: linear-gradient(90deg, #FA008A 0%, #1E22AA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 @layer base {

@@ -26,7 +26,7 @@ export default function Explore() {
       
       <div className="flex-1 overflow-y-auto pb-4">
         {/* Hero Section */}
-        <div className="bg-primary text-primary-foreground p-6 rounded-b-3xl shadow-md relative overflow-hidden">
+        <div className="bg-brand-gradient text-white p-6 rounded-b-3xl shadow-md relative overflow-hidden">
           <div className="absolute top-0 right-0 opacity-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4">
             <svg width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </div>

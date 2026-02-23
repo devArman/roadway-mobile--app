@@ -39,8 +39,11 @@ export function TopNav({ title, showBack = false, backTo = "/", onBack, rightAct
         )}
       </div>
       
-      <div className={`flex-1 text-center font-bold text-lg truncate ${platform === "ios" ? "" : "text-left pl-2"}`}>
-        {title}
+      <div className={`flex-1 flex items-center justify-start pl-2`}>
+        <div className="font-extrabold text-xl tracking-tight flex items-center">
+          <span className="text-primary">ROADWAY</span>
+          <span className="text-brand-pink ml-1">MOVING</span>
+        </div>
       </div>
       
       <div className="w-10 flex justify-end">

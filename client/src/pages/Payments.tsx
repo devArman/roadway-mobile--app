@@ -45,7 +45,7 @@ export default function Payments() {
             <p className="text-neutral-400 text-sm font-medium mb-1">Current Balance</p>
             <h2 className="text-4xl font-bold mb-6">${hasInvoices ? "1,250.00" : "0.00"}</h2>
             
-            <Button className="w-full bg-primary hover:bg-primary/90 text-white font-bold h-12" disabled={!hasInvoices}>
+            <Button className="w-full bg-brand-gradient hover:opacity-90 text-white font-bold h-12 border-0" disabled={!hasInvoices}>
               Make a Payment
             </Button>
           </div>

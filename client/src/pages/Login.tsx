@@ -48,9 +48,10 @@ export default function Login() {
       
       <div className="flex-1 overflow-y-auto p-6 flex flex-col justify-center">
         
-        <div className="mb-10 text-center">
-          <div className="w-16 h-16 bg-black rounded-2xl mx-auto mb-4 flex items-center justify-center text-white font-bold text-2xl tracking-tighter">
-            RM
+        <div className="mb-10 text-center flex flex-col items-center">
+          <div className="font-extrabold text-3xl tracking-tight flex items-center justify-center mb-6">
+            <span className="text-primary">ROADWAY</span>
+            <span className="text-[#FA008A] ml-2">MOVING</span>
           </div>
           <h1 className="text-2xl font-bold">Sign In</h1>
           <p className="text-muted-foreground text-sm mt-1">Access your Roadway Moving account</p>
